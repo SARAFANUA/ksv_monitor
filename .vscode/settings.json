@@ -1,0 +1,6 @@
+{
+    "css.customData": [
+        "node_modules/tailwindcss/lib/css/custom-data.css"
+    ],
+    "css.lint.unknownAtRules": "ignore"
+}

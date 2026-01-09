@@ -1,0 +1,50 @@
+<svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    @keyframes spin {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: .5; }
+    }
+    .spin {
+      transform-origin: center;
+      animation: spin 6s linear infinite;
+    }
+    .pulse {
+      animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+    }
+  </style>
+
+  <!-- Зовнішній Гексагон -->
+  <path
+    d="M12 2L21 7V17L12 22L3 17V7L12 2Z"
+    stroke="#2563eb"
+    stroke-width="2"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+
+  <!-- Анімоване кільце сканування -->
+  <g class="spin">
+    <circle
+      cx="12"
+      cy="12"
+      r="5.5"
+      stroke="#2563eb"
+      stroke-width="1"
+      stroke-dasharray="2 4"
+      opacity="0.6"
+    />
+  </g>
+
+  <!-- Центральне "Ядро" -->
+  <circle
+    cx="12"
+    cy="12"
+    r="2.5"
+    fill="#2563eb"
+    class="pulse"
+  />
+</svg>
